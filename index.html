@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Account Deletion Request</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+background:#f5f5f5;
+margin:0;
+padding:0;
+}
+
+.container{
+max-width:800px;
+margin:50px auto;
+background:#fff;
+padding:30px;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h1{
+color:#333;
+}
+
+p{
+line-height:1.6;
+color:#555;
+}
+
+button{
+background:#d9534f;
+color:#fff;
+border:none;
+padding:12px 20px;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#c9302c;
+}
+
+.footer{
+margin-top:30px;
+font-size:14px;
+color:#777;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Delete Your Account</h1>
+
+<p>
+If you would like to delete your account and all associated data from our app,
+you can request account deletion using the button below.
+</p>
+
+<p>
+Once your request is submitted, your account and personal data will be permanently deleted
+from our servers within 7 days.
+</p>
+
+<p>
+Data that will be deleted:
+</p>
+
+<ul>
+<li>Your profile information (name, phone number, profile photo)</li>
+<li>Your account authentication data</li>
+<li>App related activity and user data</li>
+</ul>
+
+<p>
+Some information may be retained if required by law or for security and fraud prevention.
+</p>
+
+<button onclick="deleteAccount()">Request Account Deletion</button>
+
+<div class="footer">
+<p>
+If you face any problem deleting your account, contact us at:
+<br>
+<strong>support@yourapp.com</strong>
+</p>
+</div>
+
+</div>
+
+<script>
+function deleteAccount(){
+alert("Your account deletion request has been received. Our team will process it within 7 days.");
+}
+</script>
+
+</body>
+</html>
